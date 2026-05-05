@@ -1,0 +1,173 @@
+@font-face {
+    font-family: "Schoolbell".cursive;
+    src 
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#fuenteExterna {
+    font-size: 25px;
+}
+
+.eagle-lake-regular {
+    font-family: "Eagle Lake", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.cinzel-decorative-regular {
+    font-family: "Cinzel Decorative", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.cinzel-decorative-bold {
+    font-family: "Cinzel Decorative", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.cinzel-decorative-black {
+    font-family: "Cinzel Decorative", serif;
+    font-weight: 900;
+    font-style: normal;
+}
+
+#menu {
+    background-color: rgba(120, 58, 14, 0.945);
+    padding: 8px;
+    box-shadow: 5px 5px 30px 5px black;
+}
+
+#menu li {
+    display: inline-block;
+    list-style: none;
+    padding: 3px;
+    padding-left: 5px;
+}
+
+#menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+#fuenteExterna {
+    font-size: 25px;
+}
+
+#cajalogo {
+    background-color: rgb(214, 117, 57);
+}
+
+#textosInformaticos {
+    padding: 100px;
+}
+
+.titulosPies {
+    font-size: 27px;
+    color: rgba(199, 107, 50, 0.715);
+}
+
+p:nth-child(even) {
+    color: red;
+}
+
+.btn-redes {
+    width: 40px;
+    height: 40px;
+    background-color: aquamarine;
+    transition: 0.7s;
+}
+
+.btn-redes:hover {
+    background-color: cadetblue;
+}
+
+.btn-redes:active {
+    transform: scale(0.95);
+}
+
+.correoContacto {
+    border: 2px solid goldenrod;
+    padding: 10px;
+    outline: none;
+}
+
+.correoContacto:focus {
+    border-color: lightblue;
+}
+
+.correoContacto:invalid {
+    border-color: firebrick;
+}
+
+@media (max-width:450px) {
+    .serviciosPpal {
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        flex-direction: column;
+        margin-top: 50px;
+    }
+}
+
+@media (min-width:450px) {
+    .serviciosPpal {
+        display: flex;
+        justify-content: space-evenly;
+        flex-direction: row;
+        margin-top: 50px;
+
+    }
+}
+
+.cajaServicios {
+    width: 250px;
+    height: 250px;
+    background-color: #c28f4e;
+    animation: cambioColores 3s infinite;
+    box-shadow: 5px 5px 15px 2px #3a231b;
+    margin-top: 10px;
+}
+
+.cajaServicios:hover {
+    animation: reboteAnimacion;
+    animation-duration: 2.6s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    animation-fill-mode: both;
+
+}
+
+@keyframes cambioColores {
+    from {
+        background-color: #512405;
+    }
+
+    to {
+        background-color: #c28f4e;
+    }
+}
+
+@keyframes reboteAnimacion {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translate(-30px);
+    }
+}
+
+h2 
+{
+    font-family: "Schoolbell".cursive;
+}
